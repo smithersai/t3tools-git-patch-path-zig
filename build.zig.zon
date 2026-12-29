@@ -1,0 +1,8 @@
+.{
+    .name = .t3tools_git_patch_path,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0x3dcb9da734e724ef,
+    .dependencies = .{},
+    .paths = .{ "build.zig", "build.zig.zon", "src", "tests", "LICENSE", "README.md", "CHANGELOG.md" },
+}
